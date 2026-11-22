@@ -1,0 +1,11 @@
+timestamp,event_id,log_source,host_hostname,source_ip,destination_ip,user_name,mitre_tactic,mitre_technique_id,sigma_rule_title,severity,incident_score
+2026-11-22T14:02:11Z,EVT-90401,win_event_security,dc-prod-01.corp,198.51.100.74,10.0.1.10,administrator,Credential Access,T1003.001,LSASS Process Memory Dump via Procdump,CRITICAL,98
+2026-11-22T14:03:45Z,EVT-90402,win_event_security,dc-prod-01.corp,10.0.1.10,10.0.1.25,SYSTEM,Execution,T1059.001,Suspicious PowerShell EncodedCommand Argument,CRITICAL,94
+2026-11-22T14:05:20Z,EVT-90403,linux_auth,bastion-linux-01,203.0.113.19,10.0.2.15,root,Initial Access,T1110.001,SSH Password Spraying Velocity Exceeded,HIGH,88
+2026-11-22T14:08:12Z,EVT-90404,aws_cloudtrail,aws-prod-account,185.220.101.5,129840192841,svc-deployer,Lateral Movement,T1078,CloudTrail Console Login Without MFA From Tor Exit Node,CRITICAL,96
+2026-11-22T14:10:33Z,EVT-90405,zeek_dns,fw-edge-01,10.0.3.50,198.51.100.200,web-user,Command and Control,T1071.004,DNS Tunneling Query Length and Frequency Anomaly,HIGH,85
+2026-11-22T14:12:05Z,EVT-90406,suricata_ids,ips-sensor-dmz,10.0.1.25,45.33.32.156,achowdhury,Exfiltration,T1048,Unusual Outbound Data Exfiltration over Alternative Port 8443,CRITICAL,92
+2026-11-22T14:14:40Z,EVT-90407,win_event_security,ws-finance-08,10.0.4.12,10.0.1.10,jdoe,Persistence,T1547.001,Registry Run Keys Modification for Hidden Persistence,MEDIUM,72
+2026-11-22T14:16:18Z,EVT-90408,linux_auth,app-api-worker,10.0.2.55,10.0.2.60,deployer,Privilege Escalation,T1548.003,Sudoers Privileged Command Execution with NOPASSWD,HIGH,84
+2026-11-22T14:18:55Z,EVT-90409,aws_cloudtrail,aws-prod-account,198.51.100.88,129840192841,admin-breakglass,Defense Evasion,T1562.001,CloudTrail Logging Stop Request Detected,CRITICAL,99
+2026-11-22T14:21:10Z,EVT-90410,zeek_dns,fw-edge-01,10.0.1.10,8.8.8.8,SYSTEM,Discovery,T1046,High-Volume Network Port Scan to Internal CIDRs,MEDIUM,68
